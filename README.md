@@ -10,12 +10,12 @@ A practical guide to deciding whether an enterprise AI or agent use case should 
 
 | Part | Question | Read |
 |---|---|---|
-| 1. Qualify | Should this be built, and in what form? | [part1-qualify.md](docs/field-guide/part1-qualify.md) |
-| 2. Architect | How should it be designed, and what are the trade-offs? | [part2-architect.md](docs/field-guide/part2-architect.md) |
-| 3. Prove | What must be demonstrated before production? | [part3-prove.md](docs/field-guide/part3-prove.md), [ADR templates](docs/field-guide/part3-adr-templates.md) |
-| 4. Implement | What does a governed agent skeleton look like? | [part4-reference-implementation.md](docs/field-guide/part4-reference-implementation.md) |
+| 1. Qualify | Should this be built, and in what form? | [part1-qualify.md](./docs/field-guide/part1-qualify.md) |
+| 2. Architect | How should it be designed, and what are the trade-offs? | [part2-architect.md](./docs/field-guide/part2-architect.md) |
+| 3. Prove | What must be demonstrated before production? | [part3-prove.md](./docs/field-guide/part3-prove.md), [ADR templates](docs/field-guide/part3-adr-templates.md) |
+| 4. Implement | What does a governed agent skeleton look like? | [part4-reference-implementation.md](./docs/field-guide/part4-reference-implementation.md) |
 
-The full guide is also available as [PDF](docs/field-guide/Databricks_Enterprise_AI_Field_Guide.pdf) and [Word](docs/field-guide/Databricks_Enterprise_AI_Field_Guide.docx).
+The full guide is also available as [PDF](./docs/field-guide/Databricks_Enterprise_AI_Field_Guide.pdf) and [Word](./docs/field-guide/Databricks_Enterprise_AI_Field_Guide.docx).
 
 ## Key ideas
 - **Five qualification outcomes:** agentic AI, natural-language analytics, conventional data/ML, a standard application pattern, or not ready yet.
